@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Happy Birthday Celebration 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="background-image:url('/Pink\ Purple\ Star\ Happy\ Birthday.png') ;">
+    <!-- Animated Background Elements -->
+    <div class="background-animation">
+        <div class="floating-balloons">
+            <div class="balloon balloon-1">🎈</div>
+            <div class="balloon balloon-2">🎈</div>
+            <div class="balloon balloon-3">🎈</div>
+            <div class="balloon balloon-4">🎈</div>
+            <div class="balloon balloon-5">🎈</div>
+        </div>
+        <div class="confetti-container" id="confettiContainer"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🎂 Happy Birthday Cinta </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#game" class="nav-link">Game</a></li>
+                <li><a href="#countdown" class="nav-link">Special Massage</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title animate-bounce">Happy Birthday Princess!❤️🎉</h2>
+            <p class="hero-subtitle"></p>
+            <div class="birthday-candles">
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                    <div class="wax"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                    <div class="wax"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                    <div class="wax"></div>
+                </div>
+            </div>
+            <button class="cta-button" id="celebrateBtn">Start the Celebration! 🎊</button>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">📸 Memory Gallery</h2>
+            <div class="gallery-controls">
+                <button class="gallery-btn" id="gridViewBtn">Grid View</button>
+                <button class="gallery-btn" id="slideshowViewBtn">Slideshow</button>
+            </div>
+            
+            <!-- Grid View -->
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-caption="Birthday Party 2024">
+                    <img src="image1.jpg" alt="Birthday celebration">
+                    <div class="gallery-overlay">
+                        <h3>28 February 2024</h3>
+                        <p>This is how we start</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Cake Time!">
+                    <img src="image2.jpg" alt="Birthday cake">
+                    <div class="gallery-overlay">
+                        <h3>29 May 2024</h3>
+                        <p>Our first meet</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Friends Forever">
+                    <img src="image3.jpg" alt="Friends celebrating">
+                    <div class="gallery-overlay">
+                        <h3>31 December 2024</h3>
+                        <p>First mirror that we take together</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Birthday Surprise">
+                    <img src="image4.jpg" alt="Birthday surprise">
+                    <div class="gallery-overlay">
+                        <h3>8 july 2025</h3>
+                        <p>The pic that i really love</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Party Decorations">
+                    <img src="image5.jpg" alt="Party decorations">
+                    <div class="gallery-overlay">
+                        <h3>23 March 2025</h3>
+                        <p>Our first iftar together and the moment what have we done</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Group Photo">
+                    <img src="image6.jpg" alt="Group photo">
+                    <div class="gallery-overlay">
+                        <h3>1 August 2025</h3>
+                        <p>The most valuable picture of us</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slideshow View -->
+            <div class="gallery-slideshow" id="gallerySlideshow" style="display: none;">
+                <div class="slideshow-container">
+                    <div class="slide active">
+                        <img src="image3.jpg" alt="Birthday celebration">
+                        <div class="slide-caption">First mirror that we take together</div>
+                    </div>
+                    <div class="slide">
+                        <img src="image5.jpg" alt="Birthday cake">
+                        <div class="slide-caption">ur first iftar together and the moment what have we done</div>
+                    </div>
+                    <div class="slide">
+                        <img src="image6.jpg" alt="Friends celebrating">
+                        <div class="slide-caption">The most valuable picture of us</div>
+                    </div>
+                </div>
+                <button class="slide-btn prev" id="prevSlideBtn">❮</button>
+                <button class="slide-btn next" id="nextSlideBtn">❯</button>
+                <div class="slide-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+                    <div class="track-info">
+                        <h3 id="trackTitle">Happy Birthday Song</h3>
+                        <p id="trackArtist">Birthday Collection</p>
+                        
+                <div class="player-controls">
+                    <button class="control-btn" id="prevTrackBtn"></button>
+                    <button class="control-btn play-pause-btn" id="playPauseBtn"></button>
+                </div>
+
+                <!-- Audio elements -->
+                <audio id="audioPlayer" preload="metadata">
+                    <source src="" type="audio/mpeg">
+                </audio>
+            </div>
+
+    <!-- Puzzle Game Section -->
+    <section id="game" class="game-section">
+        <div class="container">
+            <h2 class="section-title">🧩 Birthday Puzzle Challenge</h2>
+            <div class="game-controls">
+                <div class="difficulty-selector">
+                    <label>Difficulty:</label>
+                    <select id="difficultySelect">
+                        <option value="easy">Easy (3x3)</option>
+                        <option value="medium">Medium (4x4)</option>
+                        <option value="hard">Hard (5x5)</option>
+                    </select>
+                </div>
+                <div class="game-stats">
+                    <div class="stat">
+                        <span>Time:</span>
+                        <span id="gameTimer">00:00</span>
+                    </div>
+                    <div class="stat">
+                        <span>Moves:</span>
+                        <span id="moveCounter">0</span>
+                    </div>
+                </div>
+                <button class="game-btn" id="newGameBtn">New Game</button>
+                <button class="game-btn" id="showSolutionBtn">Show Solution</button>
+            </div>
+
+            <div class="puzzle-container">
+                <div class="puzzle-board" id="puzzleBoard">
+                    <!-- Puzzle pieces will be generated here -->
+                </div>
+                <div class="solution-preview" id="solutionPreview">
+                    <h4>Solution Preview:</h4>
+                    <img src="" alt="Solution" id="solutionImage">
+                </div>
+            </div>
+
+            <div class="game-completion" id="gameCompletion" style="display: none;">
+                <div class="completion-message">
+                    <h3>🎉 Congratulations! 🎉</h3>
+                    <p>You solved the puzzle!</p>
+                    <p>Time: <span id="finalTime"></span></p>
+                    <p>Moves: <span id="finalMoves"></span></p>
+                    <button class="game-btn" id="playAgainBtn">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section class="message-section" id="message">
+    <div class="container">
+      <div class="message-card">
+        <h2 class="message-title">A Special Message for You</h2>
+        <div class="message-content">
+          <p class="message-signature fade-in-text">
+            Pada tanggal 27 August 2004 lahirlah seorang bidadari kecil yang bernama Izzatul Adawiyah.Kehadiran seorang bidadari kecil ini bukan sekadar insan biasa , tetapi kehadirannya mampu menyejukkan hati saat semua rasa keresahan serta menjadi penguat semangat Ketika semuanya teras berat.Wajahnya menyimpan seribu ketenangan manakala senyumannya ibarat mentari pagi yang menyinarkan bumi selepas malam yang panjang dan tutur katanya mampu untuk menenagkan jiwa jiwa yang gelisah. ❤️
+          </p>
+          <p class="message-signature fade-in-text">
+            Seiring masa berlalu , kecantikkan yang ada pada dirinya tidak hanya terlihat pada luaran, tetapi semakin terselah kelembutan hati ,ketulusan dan kesetiaan yang terpancar dari setiap tindakannya.Dia lah Wanita yang membuat dunia terasa lebih indah dengan kehadirannya mampu mengubah hari yang suram menjadi penuh makna dan membuatkan ku yang mengenalinya merasa bersyukur kerana dipertemukan dengannya. ❤️
+          </p>
+          <p class="message-signature fade-in-text">
+            Dialah Insan yang meghadirkan Kembali warna dalam kehidupanku dan membuatkan aku belajar apa itu cinta sejati ,kesabaran dan keikhlasan.Setiap detik bersamanya terasa begitu berharga seolah olah waktu tidak pernah cukup untuk bersamanya.Aku bersyukur dipertemukan dengannya, kerana dialah alasan mengapa aku belajar menjadi lebih baik setiap hari.Dan aku ingin menjadi insan yang menemaninya saat dia berada dibawah sehingga Berjaya sebagaimana dia telah menjadi Cahaya yang menerangi jalan hidupku. ❤️
+          </p>
+            <p class="message-signature fade-in-text">
+            Selamat ulang tahun kelahiran yang ke-21 sayang. Semoga setiap langkahmu sentiasa dipermudahkan ,setiap doamu dimakbulkan dan apa yang diinginkan menjadi kenyataan.Semoga Allah sentiasa melindungi princess kecil yang bernama Izzatul Adawiyah, dan dikurniakan kebahagiaan yang tidak pernah putus dalam hidupmu.Terima kasih kerana hadir dalam hidupku semoga aku dapat menjadi orang yang setia menemanimu dalam setiap perjalananmu. ❤️
+          </p>
+        </div>
+        </div>
+       </div>
+ </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Made by Zami.All Right reserve. Birthday Celebration Website. Made with ❤️ for special moments!</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#game">Game</a>
+                <a href="#Special Massage">Special Massage</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
